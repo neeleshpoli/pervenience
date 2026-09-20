@@ -1,13 +1,13 @@
 name = "Stfu"
-filename = "Stfu-2.9.1-26.2.jar"
+filename = "Stfu-2.9.1-26.3.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/Rg9WdvvR/versions/dvsmI3QK/Stfu-2.9.1-26.2.jar"
+url = "https://cdn.modrinth.com/data/Rg9WdvvR/versions/3QE150pC/Stfu-2.9.1-26.3.jar"
 hash-format = "sha512"
-hash = "03eb2672d7c48797e300edc9962f0e8664ee57bdf33d8543712e0bd132fa092e08b3e9e4319e9bc9f85faac0bc4f12f65ea129d689068386647511abcc97bacb"
+hash = "605b1c2bda5fb70dd86d0fa2d3f326f26f25e76f8e15e34ee992190e32ca74770e789370f5e1ba3ea42ca96e3dca98d40864f65fab186d5e85a072ff4b770bfd"
 
 [update]
 [update.modrinth]
 mod-id = "Rg9WdvvR"
-version = "dvsmI3QK"
+version = "3QE150pC"

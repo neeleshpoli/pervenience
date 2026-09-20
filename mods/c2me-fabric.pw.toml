@@ -1,13 +1,13 @@
 name = "Concurrent Chunk Management Engine (Fabric)"
-filename = "c2me-fabric-mc26.2-0.4.2-alpha.0.43.jar"
+filename = "c2me-fabric-mc26.3-0.4.2-alpha.0.85.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/VSNURh3q/versions/jSMMstCy/c2me-fabric-mc26.2-0.4.2-alpha.0.43.jar"
+url = "https://cdn.modrinth.com/data/VSNURh3q/versions/XgxQ7H1c/c2me-fabric-mc26.3-0.4.2-alpha.0.85.jar"
 hash-format = "sha512"
-hash = "c9c9c9babe4d94e06abf72c92e453aaa39c82634a7ae646d1041f673e12eff3d99e77e205a686ea53d0a5ae143e9e1e6ed595b3ccfcaeafe64cbfb6327e2f375"
+hash = "f669e5be126d03d87ed2d085f6a32ade0fe159569856dcf7697ee64b7a685f6ce8f9b7e02ec0328b7928f83c1fefba02d8a1a0e1211311c4ecaab6f00a264c53"
 
 [update]
 [update.modrinth]
 mod-id = "VSNURh3q"
-version = "jSMMstCy"
+version = "XgxQ7H1c"

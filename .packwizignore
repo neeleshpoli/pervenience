@@ -14,3 +14,4 @@ LICENSE
 packwiz.exe
 packwiz
 *.exe
+*.mrpack

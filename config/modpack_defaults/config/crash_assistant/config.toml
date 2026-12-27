@@ -1,0 +1,18 @@
+[general]
+upload_to = "mclo.gs"
+
+[text]
+modpack_name = "Pervenience"
+
+[modpack_modlist]
+enabled = false
+
+[piracy]
+enabled = true
+delay = 0
+
+[greeting]
+shown_greeting = true
+
+[scripts]
+enabled = false

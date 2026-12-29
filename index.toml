@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/modpack_defaults/config/DistantHorizons.toml"
-hash = "5ec18a0770e6e9b7edd1839a4c8e4d6e50d4e45e0ba2a7880324bfb2a90aa3da"
+hash = "b20c8b7eb74f5eac31b97ee8c3d927f8581b500643308ff20440454bdd3f2bce"
 
 [[files]]
 file = "config/modpack_defaults/config/crash_assistant/config.toml"
@@ -59,7 +59,7 @@ metafile = true
 
 [[files]]
 file = "mods/configmanager.pw.toml"
-hash = "db4c46fe50a40dcdf6b83ca48cac9ea3ce6cdd7f6a55faa3be70bf1d19ac3eee"
+hash = "df1807bea9c6c487b6c4d28801a7e29ff16d9b9c98f1029e3b9a2199628b7e79"
 metafile = true
 
 [[files]]
@@ -205,9 +205,4 @@ metafile = true
 [[files]]
 file = "mods/vmp-fabric.pw.toml"
 hash = "32881ce6241899d0efa41e6003f055d30cf47299174abb161c21da3ca2127502"
-metafile = true
-
-[[files]]
-file = "mods/zconfig.pw.toml"
-hash = "8078347c8e2fd79bbb3e414fd36bc319e2d043f8d3b955c14f430fee0b5d6843"
 metafile = true

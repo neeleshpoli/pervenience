@@ -1,6 +1,6 @@
 name = "Config Manager"
 filename = "ConfigManager-fabric-26.4-1.2.0.jar"
-side = "server"
+side = "both"
 
 [download]
 url = "https://cdn.modrinth.com/data/jlNms3Jp/versions/LwfKbjZG/ConfigManager-fabric-26.4-1.2.0.jar"

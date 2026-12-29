@@ -1,12 +1,12 @@
 name = "Pervenience"
 author = "neeleshpoli"
-version = "2.0.0"
+version = "3.0.0"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "c8297d8615a7eeaeba5a102c56315c075b8e553a152fa0de79f243405a035627"
+hash = "17c3bd104c09cf170d5544723828a1e2dc3c4335acff867f3fd9e0bd8adbae36"
 
 [versions]
 fabric = "0.20.1"
